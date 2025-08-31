@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722634082222",
+    "project_id": "personal-finance-335b1",
+    "storage_bucket": "personal-finance-335b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722634082222:android:63e1c59695822d3291aa3f",
+        "android_client_info": {
+          "package_name": "com.example.personal_finance_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZJkFjq1jVXwc1fKTPC_1NARMgiU67AQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
